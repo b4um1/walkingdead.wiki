@@ -1,1 +1,3 @@
-Welcome to the walkingdead wiki!
+
+Our defined color for UI-Elements:
+#29ABE2
